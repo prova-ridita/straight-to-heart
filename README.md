@@ -1,3 +1,25 @@
+🔐 Root Access To Heart — Valentine Portal
+Live Demo
+
+
+
+“I can bypass firewalls, but I can't hack the distance between us.”
+A CTF-style (Capture The Feelings) Valentine's Day proposal website designed for tech enthusiasts and cybersecurity lovers.
+
+   
+
+⚡ Features (The Payload)
+🕵️‍♂️ Social Engineering Evasion: The "No" button runs away when hovered (Impossible to reject).
+💻 Hacker Terminal Effect: Cinematic typing animation that decrypts the love letter.
+🔓 3 Unlockable Gifts: Letter, Date Plans, and Promises.
+📲 WhatsApp Data Exfiltration: Automatically sends the selected date plans to your WhatsApp.
+🎲 Random Reason Generator: Decrypts a new reason "Why I Love You" on every click.
+🎵 Background Music: Auto-playing romantic lo-fi track with a toggle button.
+📱 Responsive Design: Optimized for Mobile, Tablet, and Desktop.
+🚀 Installation & Setup
+You can run this project locally or deploy it to the web.
+
+1️⃣ Clone the Repository
 git clone [https://github.com/CatHaxor/Root-Access-To-Heart.git](https://github.com/CatHaxor/Root-Access-To-Heart.git)
 cd Root-Access-To-Heart
 2️⃣ Run Locally
